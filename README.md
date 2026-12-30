@@ -1,4 +1,4 @@
-# Hi, I'm Manaswita Kodali!
+# Hi, I'm Manaswita!
 
 **Software Engineering · Data Engineering · AI/ML Engineering**
 
